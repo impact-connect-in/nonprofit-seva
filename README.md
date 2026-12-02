@@ -9,7 +9,7 @@
   <img alt="Price" src="https://img.shields.io/badge/price-free-0E6B45?style=for-the-badge">
 </p>
 
-A clean, light WordPress theme that gives a small Indian nonprofit a credible website. No agency. No plugins needed.
+A clean, light WordPress theme that gives an Indian nonprofit a credible website. No agency. No plugins needed.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/impact-connect-in/nonprofit-seva/main/screenshot.png" alt="Seva Theme home page: hero, impact numbers and programs" width="90%">
